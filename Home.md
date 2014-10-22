@@ -1,5 +1,9 @@
 Welcome to the science-browser wiki!
 
+# MozFest
+If you're able to join the session at Mozilla Festival please add your questions and contributions here
+https://etherpad.mozilla.org/mozscience-sciencebrowser
+
 # Things that could/should be featured but aren't.  
 
 If you've got a suitable demo please share.
