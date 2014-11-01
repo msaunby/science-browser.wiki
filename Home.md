@@ -14,6 +14,9 @@ Audio http://www.smartjava.org/content/exploring-html5-web-audio-visualizing-sou
 There's a whole load of things that could be done using web pages to create lab instruments.
 
 
+Maths examples using threejs https://github.com/unconed/MathBox.js/
+
+
 # More data
 
 http://studyforrest.org
