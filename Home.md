@@ -16,8 +16,15 @@ There's a whole load of things that could be done using web pages to create lab 
 
 Maths examples using threejs https://github.com/unconed/MathBox.js/
 
+Better mapping
+
+http://blog.thematicmapping.org/2014/03/using-web-map-services-with-threejs.html
+
+https://github.com/jarped/wxs.threejs
+
+http://labs.kartverket.no/wcs-i-threejs/
+
 
 # More data
 
 http://studyforrest.org
-
