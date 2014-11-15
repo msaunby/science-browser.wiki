@@ -25,6 +25,11 @@ https://github.com/jarped/wxs.threejs
 http://labs.kartverket.no/wcs-i-threejs/
 
 
+# Other threejs/WebGL demos and resources
+
+http://www.kevs3d.co.uk/dev/shaders/ GPU Shader Experiments
+
 # More data
 
 http://studyforrest.org
+
