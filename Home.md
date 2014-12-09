@@ -29,6 +29,8 @@ http://labs.kartverket.no/wcs-i-threejs/
 
 http://www.kevs3d.co.uk/dev/shaders/ GPU Shader Experiments
 
+http://potree.org/wp/ WebGL point clouds (for LIDAR and similar)
+
 # More data
 
 http://studyforrest.org
