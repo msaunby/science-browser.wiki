@@ -26,6 +26,8 @@ http://labs.kartverket.no/wcs-i-threejs/
 
 http://turfjs.org/
 
+For pretty globes see -
+http://learningthreejs.com/blog/2013/09/16/how-to-make-the-earth-in-webgl/
 
 # Other threejs/WebGL demos and resources
 
