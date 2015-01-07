@@ -35,6 +35,8 @@ http://www.kevs3d.co.uk/dev/shaders/ GPU Shader Experiments
 
 http://potree.org/wp/ WebGL point clouds (for LIDAR and similar)
 
+http://cg.alexandra.dk/?p=1386 Optimising data transfer
+
 # More data
 
 http://studyforrest.org
