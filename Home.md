@@ -37,6 +37,14 @@ http://potree.org/wp/ WebGL point clouds (for LIDAR and similar)
 
 http://cg.alexandra.dk/?p=1386 Optimising data transfer
 
+# Volume rendering
+
+Optimising for mobile devices: http://wscg.zcu.cz/WSCG2012/short/B71-full.pdf
+
+Tutorial: http://lebarba.com/blog/
+
+With internal shadows: http://nopjia.blogspot.com.ar/2012/09/webgl-volumetric-renderer.html
+
 # More data
 
 http://studyforrest.org
