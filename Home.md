@@ -49,3 +49,8 @@ With internal shadows: http://nopjia.blogspot.com.ar/2012/09/webgl-volumetric-re
 
 http://studyforrest.org
 
+# Cool examples of best practice
+http://kinect.childnodes.com/
+http://www.wired.com/2014/12/sci-fi-worthy-interface-tracking-criminal-botnets
+http://vimeo.com/100818043
+
