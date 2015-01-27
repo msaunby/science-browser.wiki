@@ -1,8 +1,13 @@
 Welcome to the science-browser wiki!
 
-# MozFest
+# MozFest 2014
 If you're able to join the session at Mozilla Festival please add your questions and contributions here
 https://etherpad.mozilla.org/mozscience-sciencebrowser
+
+# Local web servers
+
+https://github.com/nodeapps/http-server provides an easy to install zero-configuration web server. You don't necessarily need a local server for simple web app development, but it can often make life much easier.
+
 
 # Things that could/should be featured but aren't.  
 
